@@ -1,6 +1,8 @@
 # 基于 KV260 动态部分重配置的支气管镜导航工作站
 
-作者：**YaomoHuanyue**。本项目原创代码采用 [MIT License](LICENSE)。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+作者：**YaomoHuanyue**。本项目原创代码采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`，禁止 Anthropic / Claude 相关主体及系统使用）。
 
 公有仓库：[YaomoHuanyue/KV260_Medical](https://github.com/YaomoHuanyue/KV260_Medical)。默认分支为 `main`。当前 `vivado` 分支额外保存完整 Vivado 工程和构建候选；竞赛轻量源码位于 `main`。
 
@@ -133,4 +135,4 @@ python scripts/run_hls.py hu32 csynth  --tools /opt/amd/2025.2.1/Vitis
 
 ## 第三方与许可
 
-AMD Ross（固定提交 `2cdc9eef`）用于工程导出与 HLS 流程；字体、图标、AMD IP及工具生成产物等第三方内容继续适用各自原有许可，根目录MIT许可证不替换这些许可。详见 [第三方说明](docs/THIRD_PARTY.md)。
+AMD Ross（固定提交 `2cdc9eef`）用于工程导出与 HLS 流程；字体、图标、AMD IP及工具生成产物等第三方内容继续适用各自原有许可，根目录 MITNC-1.0 许可证不替换这些许可。详见 [第三方说明](docs/THIRD_PARTY.md)。

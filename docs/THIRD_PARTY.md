@@ -6,4 +6,4 @@ AMD Ross用于本次Vivado工程导出、还原检查和HLS流程。官方来源
 
 界面字体和图标等第三方内容保留各自邻近LICENSE。AMD工具、XRT和板卡IP按其各自许可安装，不随本仓库复制工具安装目录。
 
-项目所有者已选择MIT许可证，适用于本项目原创代码，版权作者为YaomoHuanyue，见根目录LICENSE。第三方字体、图标、AMD IP及工具生成产物等内容继续适用各自原有许可；根目录MIT许可证不改变其原有条款。
+项目所有者已选择 MIT + NO CLAUDE License (MITNC-1.0)（`LicenseRef-MITNC-1.0`），适用于本项目原创代码，版权作者为 YaomoHuanyue，见根目录 LICENSE（对 Anthropic, PBC 及其关联方与 Claude 相关系统/爬虫保留全部权利）。第三方字体、图标、AMD IP及工具生成产物等内容继续适用各自原有许可；根目录 MITNC-1.0 许可证不改变其原有条款。
